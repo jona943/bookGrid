@@ -13,15 +13,15 @@ Seguimiento de progreso por fases para la construcción de **bookGrid** (`client
 
 ---
 
-## Fase 1 — Base de Datos y Modelos (`server/`)
+## Fase 1 — Base de Datos y Modelos (`server/`) (Completada)
 
-- [ ] Alinear variables `MONGODB_URI` y `CLIENT_URL` en `server/.env` y `server/.env.example`.
-- [ ] Levantar instancia local de MongoDB (`mongodb://127.0.0.1:27017/bookGrid`).
-- [ ] Crear módulo de conexión `server/src/config/db.js` e integrarlo en `server/src/server.js`.
-- [ ] Crear modelo `server/src/models/Admin.js` (`username`, `passwordHash`).
-- [ ] Crear modelo `server/src/models/Settings.js` (días laborales, horarios, anticipo, términos legales, `isConfigured`).
-- [ ] Crear modelo `server/src/models/Appointment.js` (datos del cliente, fecha, bloque horario con índice único compuesto, aceptación legal, anticipo, estado).
-- [ ] Crear inicialización automática (seed) de administrador único y documento base de `Settings`.
+- [x] Alinear variables `MONGODB_URI` y `CLIENT_URL` en `server/.env` y `server/.env.example`.
+- [x] Levantar instancia local de MongoDB (`mongodb://127.0.0.1:27017/bookGrid`).
+- [x] Crear módulo de conexión `server/src/config/db.js` e integrarlo en `server/src/server.js`.
+- [x] Crear modelo `server/src/models/Admin.js` (`username`, `passwordHash`).
+- [x] Crear modelo `server/src/models/Settings.js` (días laborales, horarios, anticipo, términos legales, `isConfigured`).
+- [x] Crear modelo `server/src/models/Appointment.js` (datos del cliente, fecha, bloque horario con índice único compuesto, aceptación legal, anticipo, estado).
+- [x] Crear inicialización automática (seed) de administrador único y documento base de `Settings`.
 
 ---
 
